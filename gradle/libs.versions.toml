@@ -1,0 +1,22 @@
+[versions]
+agp = "8.10.1"
+junit = "4.13.2"
+junitVersion = "1.3.0"
+espressoCore = "3.7.0"
+appcompat = "1.7.1"
+material = "1.13.0"
+paho = "1.2.5"
+pahoAndroid = "1.1.1"
+
+[libraries]
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+paho-client = {module = "org.eclipse.paho:org.eclipse.paho.client.mqttv3", version.ref = "paho"}
+paho-android = {module = "org.eclipse.paho:org.eclipse.paho.android.service", version.ref = "pahoAndroid" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+
